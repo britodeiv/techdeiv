@@ -24,7 +24,7 @@ const testimonials = [
     photo:
       "https://randomuser.me/api/portraits/women/44.jpg",
     quote:
-      "A consultoria personalizada da TechFlow foi essencial para nosso crescimento sustentável."
+      "A consultoria personalizada da TechDeiv foi essencial para nosso crescimento sustentável."
   }
 ];
 
